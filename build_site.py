@@ -253,8 +253,8 @@ def get_footer(depth=0):
 
 def wrap_page(title, description, canonical_url, current_page, content, depth=0, json_ld=None, extra_scripts=""):
     rel = "../" * depth
-    css_href = f"{rel}assets/css/style.css?v=20261114_clean"
-    main_js_href = f"{rel}assets/js/main.js?v=20261114_clean"
+    css_href = f"{rel}assets/css/style.css?v=20261204_mobile3"
+    main_js_href = f"{rel}assets/js/main.js?v=20261204_mobile3"
     header_html = get_header(current_page, depth)
     footer_html = get_footer(depth)
 

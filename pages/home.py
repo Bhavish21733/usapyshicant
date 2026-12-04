@@ -318,7 +318,7 @@ def render_home(rel=""):
               <div class="service-card-thumb-wrap">
                 <img src="{rel}assets/images/services/meditation/hero.jpg" alt="Guided meditation outdoor sunrise setting" loading="lazy" width="400" height="250" />
                 <span class="service-card-thumb-badge">
-                  <span class="chakra-badge-dot" style="background:var(--champagne);"></span>
+                  <span class="chakra-badge-dot" style="background:var(--chakra-indigo);"></span>
                   Stillness
                 </span>
               </div>

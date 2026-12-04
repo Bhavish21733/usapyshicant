@@ -237,7 +237,7 @@ function initContactForm() {
 
     if (statusAlert) {
       statusAlert.className = 'form-status-alert success';
-      statusAlert.innerHTML = '<strong>Inquiry Details Prepared:</strong> Thank you, ' + nameInput.value.trim() + '. For prompt scheduling and private counsel, please call directly at <a href=\"tel:+12148998311\" style=\"color:#10B981; text-decoration:underline; font-weight:700;\">+1 (214) 899-8311</a>.';
+      statusAlert.innerHTML = '<strong>Inquiry Details Prepared:</strong> Thank you, ' + nameInput.value.trim() + '. For prompt scheduling and private counsel, please call directly at <a href=\"tel:+12148998311\" style=\"color:#047857; text-decoration:underline; font-weight:700;\">+1 (214) 899-8311</a>.';
       statusAlert.style.display = 'block';
       form.reset();
     }

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%" fill="none">
   <defs>
     <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.3"/>
-      <stop offset="70%" stop-color="#D4AF37" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#6D336E" stop-opacity="0.16"/>
+      <stop offset="70%" stop-color="#B58D4C" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#6D336E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E2C889"/>
-      <stop offset="50%" stop-color="#C5A869"/>
-      <stop offset="100%" stop-color="#8A7338"/>
+      <stop offset="0%" stop-color="#B58D4C"/>
+      <stop offset="50%" stop-color="#8B538C"/>
+      <stop offset="100%" stop-color="#6D336E"/>
     </linearGradient>
   </defs>
   <circle cx="300" cy="300" r="280" fill="url(#goldGlow)"/>
@@ -44,5 +44,5 @@
     <line x1="109" y1="109" x2="491" y2="491" stroke-dasharray="2 4"/>
     <line x1="109" y1="491" x2="491" y2="109" stroke-dasharray="2 4"/>
   </g>
-  <circle cx="300" cy="300" r="6" fill="#D4AF37"/>
+  <circle cx="300" cy="300" r="6" fill="#6D336E"/>
 </svg>

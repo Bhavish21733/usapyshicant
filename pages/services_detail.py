@@ -409,7 +409,6 @@ def render_service_page(slug, rel=""):
           <p class="invitation-lead">
             Connect directly by telephone for confidential scheduling, session availability, and personal spiritual counsel tailored to your circumstances. More than 30 years of private practice serving Dallas and an international clientele.
           </p>
-          </div>
 
           <div class="invitation-actions">
             <a href="tel:+12148998311" class="btn btn-gold btn-luxury-call">

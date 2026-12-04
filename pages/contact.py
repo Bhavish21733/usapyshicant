@@ -3,16 +3,39 @@
 
 def render_contact(rel=""):
     return f"""
-    <section class="section" style="padding-top:clamp(50px, 7vw, 84px);" aria-labelledby="contactMainHeading">
-      <div class="container">
-
-        <div class="section-header text-left" style="max-width:820px; margin-bottom:48px;">
-          <div class="eyebrow">Direct Spiritual Counsel</div>
-          <h1 id="contactMainHeading">Begin With a Conversation.</h1>
-          <p style="font-size:1.15rem; color:var(--champagne); line-height:1.7;">
+    <!-- Contact Master Hero Section -->
+    <section class="contact-index-hero" aria-labelledby="contactMainHeading">
+      <div class="services-hero-bg-overlay" aria-hidden="true">
+        <img src="{rel}assets/images/sanctuary-reading-table-crop.jpg" alt="" class="services-hero-bg-img contact-hero-bg-img" loading="eager" />
+        <div class="services-hero-gradient-scrim"></div>
+      </div>
+      <div class="container" style="position:relative; z-index:2;">
+        <div class="services-hero-content" style="margin-bottom:0;">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Direct Spiritual Counsel &middot; Dallas &amp; Worldwide
+          </div>
+          <h1 id="contactMainHeading" class="services-hero-title">
+            Begin With a Conversation.
+          </h1>
+          <p class="services-hero-description">
             Every personal journey is different. Reach out to explore the available guidance services and discuss the area in which you are seeking perspective.
           </p>
+          <div class="btn-group" style="margin-top:28px;">
+            <a href="tel:+12148998311" class="btn btn-gold">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Call +1 (214) 899-8311
+            </a>
+            <a href="#contactForm" class="btn btn-outline">
+              Send a Written Inquiry &darr;
+            </a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(44px, 6vw, 68px);" aria-label="Contact Details and Inquiry Form">
+      <div class="container">
 
         <div class="contact-grid">
           <!-- Left Column: Contact Information & Phone Highlight -->
@@ -83,7 +106,7 @@ def render_contact(rel=""):
 
               <div class="form-group">
                 <label for="serviceInterest" class="form-label">Service of Interest</label>
-                <select id="serviceInterest" name="serviceInterest" class="form-control" style="background:#0E121A; color:var(--text-primary);">
+                <select id="serviceInterest" name="serviceInterest" class="form-control" style="background:var(--bg-subtle-tint); color:var(--text-primary);">
                   <option value="general">General Spiritual Guidance Inquiry</option>
                   <option value="tarot">Tarot Reading</option>
                   <option value="psychic">Psychic Reading</option>

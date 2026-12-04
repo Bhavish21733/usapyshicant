@@ -3,16 +3,39 @@
 
 def render_gallery(rel=""):
     return f"""
-    <section class="section" style="padding-top:clamp(50px, 7vw, 84px);" aria-labelledby="galleryMainHeading">
-      <div class="container">
-
-        <div class="section-header text-left" style="max-width:820px; margin-bottom:40px;">
-          <div class="eyebrow">Visual Sanctuary</div>
-          <h1 id="galleryMainHeading">Explore the World of 9th Chakra Psychic.</h1>
-          <p style="font-size:1.15rem; color:var(--champagne); line-height:1.7;">
+    <!-- Gallery Master Hero Section -->
+    <section class="gallery-index-hero" aria-labelledby="galleryMainHeading">
+      <div class="services-hero-bg-overlay" aria-hidden="true">
+        <img src="{rel}assets/images/sanctuary-chakras-room-crop.jpg" alt="" class="services-hero-bg-img gallery-hero-bg-img" loading="eager" />
+        <div class="services-hero-gradient-scrim"></div>
+      </div>
+      <div class="container" style="position:relative; z-index:2;">
+        <div class="services-hero-content" style="margin-bottom:0;">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Visual Sanctuary &middot; Dallas Practice
+          </div>
+          <h1 id="galleryMainHeading" class="services-hero-title">
+            Explore the World of 9th Chakra Psychic.
+          </h1>
+          <p class="services-hero-description">
             Step into our private Dallas consultation sanctuary, featuring authentic reading environments, crystal arrangements, celestial symbolism, and the sacred tools of spiritual counsel.
           </p>
+          <div class="btn-group gallery-hero-actions" style="margin-top:28px;">
+            <a href="#galleryGrid" class="btn btn-gold">
+              Browse Sanctuary Gallery &darr;
+            </a>
+            <a href="tel:+12148998311" class="btn btn-outline">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              Call +1 (214) 899-8311
+            </a>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(44px, 6vw, 68px); padding-bottom:80px;" aria-label="Sanctuary Gallery Catalog">
+      <div class="container">
 
         <!-- Category Filter Tabs -->
         <div class="gallery-tabs" role="tablist" aria-label="Gallery Categories">

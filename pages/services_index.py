@@ -226,7 +226,7 @@ def render_services_index(rel=""):
               <img src="{rel}assets/images/services/meditation/content.jpg" alt="Meditation and mindfulness serene atmosphere" loading="lazy" width="400" height="220" />
               <div class="service-card-visual-overlay"></div>
               <span class="service-floating-badge">
-                <span class="chakra-badge-dot" style="background:var(--champagne);"></span>
+                <span class="chakra-badge-dot" style="background:var(--chakra-indigo);"></span>
                 Stillness
               </span>
             </div>
